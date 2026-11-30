@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tallyboard (sample design)</title>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/demo.css">
+<style>
+:root{--f:'DM';--h:'DM';--bg:#fff;--ink:#111827;--a:#2538a8;--r:6px}
+.hero{padding:70px 6% 30px}h1{font-size:54px;max-width:760px;letter-spacing:-.02em}
+.app{margin:0 6%;border:1px solid #c9ceda;display:grid;grid-template-columns:200px 1fr;font-size:15px}.side{background:#f2f3f7;padding:16px}.side p{margin:10px 0}.job{display:grid;grid-template-columns:90px 1fr 140px 100px;gap:10px;padding:13px 18px;border-bottom:1px solid #e3e6ee}
+.feat .row{display:grid;grid-template-columns:1fr 2fr;border-top:1px solid #dde;padding:26px 0}
+@media(max-width:760px){.app{grid-template-columns:1fr}.side{display:none}.job{grid-template-columns:70px 1fr}}
+</style>
+</head>
+<body data-template="tech">
+<main>
+<header class="top "><b class="biz">Tallyboard</b><nav><span>Product</span><span>Pricing</span><span>Docs</span><span>Contact</span></nav><a class="btn" data-quote>Start free trial</a></header><section class="hero"><h1>Job cards your whole workshop can see</h1><p>Software for service teams to log work, assign it and invoice it.</p><a class="btn" data-quote>Request a demo</a></section><div class="app"><div class="side"><p><b>Jobs</b></p><p>Customers</p><p>Invoices</p><p>Reports</p></div><div><div class="job"><span>J-104</span><b>Replace compressor</b><span>In progress</span><span>Today</span></div><div class="job"><span>J-105</span><b>Annual service</b><span>Waiting parts</span><span>Fri</span></div><div class="job"><span>J-106</span><b>Site inspection</b><span>Booked</span><span>Mon</span></div><div class="job"><span>J-107</span><b>Pump repair</b><span>Ready to invoice</span><span>Done</span></div></div></div><section class="pad feat"><div class="row"><h3>Log it once</h3><p>Capture the job from the phone call, with photos.</p></div><div class="row"><h3>Plan the week</h3><p>See who is booked and what is stuck.</p></div><div class="row"><h3>Bill without retyping</h3><p>Turn a finished job card into an invoice.</p></div></section>
+</main>
+<script src="../config.js"></script>
+<script src="../js/demo-bar.js"></script>
+</body>
+</html>
