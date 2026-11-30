@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Eastgate Sports Club (sample design)</title>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/demo.css">
+<style>
+:root{--f:'DM';--h:'Anton';--bg:#0f1230;--ink:#fff;--a:#c6f432;--r:0}
+h1,h2,h3{font-weight:400}.btn{color:#0f1230}
+.score{display:flex;gap:2px;overflow-x:auto;background:#c6f432}.score div{background:#1b2050;padding:12px 24px;white-space:nowrap}.score b{display:block;font:24px Anton}
+.hero{position:relative}.hero .ph{height:470px}h1{font-size:96px;position:absolute;left:5%;bottom:0;margin:0;text-transform:uppercase}
+.codes{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.codes li{border:2px solid #c6f432;padding:22px;font:26px Anton}
+.fix{width:100%;border-collapse:collapse}.fix td{padding:14px 8px;border-bottom:1px solid #fff3}
+@media(max-width:760px){.codes{grid-template-columns:1fr 1fr}h1{font-size:52px!important}}
+</style>
+</head>
+<body data-template="club">
+<main>
+<header class="top "><b class="biz">Eastgate Sports Club</b><nav><span>Sports</span><span>Fixtures</span><span>Membership</span><span>Clubhouse</span></nav><a class="btn" data-quote>Join the club</a></header><div class="score"><div>Cricket, 1st XI<b>Sat 10:00</b></div><div>Soccer, U13<b>Sat 08:30</b></div><div>Netball, seniors<b>Sun 09:00</b></div><div>Tennis league<b>Sun 14:00</b></div></div><div class="hero"><img class="ph " src="../images/demos/club/hero.jpg" alt="team on the field" width="1600" height="800"><h1>Play for Eastgate</h1></div><section class="pad"><h2>Find your sport</h2><ul class="codes"><li>Cricket</li><li>Soccer</li><li>Netball</li><li>Tennis</li><li>Padel</li><li>Hockey</li><li>Athletics</li><li>Chess</li></ul><a class="btn" data-quote>Ask about membership</a></section><section class="pad"><h2>Coming up</h2><table class="fix"><tr><td>Saturday</td><td>Cricket, home</td></tr><tr><td>Sunday</td><td>Junior soccer, away</td></tr><tr><td>Friday</td><td>Club braai</td></tr></table></section>
+</main>
+<script src="../config.js"></script>
+<script src="../js/demo-bar.js"></script>
+</body>
+</html>
